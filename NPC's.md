@@ -16,5 +16,7 @@ Leif (Viking warrior, bear of a man, town apothecary (quiet joke that he is so b
      book smart, active in town politics)
 Father Price (Head of monastery, overtly pious, decries new medicines as straying to far from using god's natural gifts)
 Sisters Mary and Tallow (Two sisters of the order, quiet, shy, twenty-somethings, Mary is super into Brent)
-Wythe, Syre, Myrr (Foreigners with suntanned skin, set up in the marketplace sell fine clothes like silk and special wines and ingredients, super outgoing and love to party (think aladin's princess jasmine types, Wythe is like aladin)
-
+Wythe, Syre, Myrr (Foreigners with suntanned skin, set up in the marketplace sell fine clothes like silk and special wines 
+     and ingredients, super outgoing and love to party (think aladin's princess jasmine types, Wythe is like aladin)
+Larry (Merchant always in the merchant square, big ol' dummy be friendly as heck, sells random stuff for random prices 
+     (sometime not even money)
