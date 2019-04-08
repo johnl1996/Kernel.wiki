@@ -39,10 +39,22 @@ Duke Echard Lionheart (Gruff older gray haired retired-general, in charge of tak
      anyone is being unfair to them, secretly also worried about invasion from the north and can be found discussing it 
      with higher ups (the invasion is real and it is coming))
 Nurse Tia (sweet but quiet (cause she doesn't know the local language)).
-High Chef Albion (To hear him one would picture the largest and most imposing of men, like a bear on steroids, he has a heavy Russian accent, actually a halfling, very small, always sweet to the princess and friend, sneaks them candies)
+High Chef Albion (To hear him one would picture the largest and most imposing of men, like a bear on steroids, he has a 
+     heavy Russian accent, actually a halfling, very small, always sweet to the princess and friend, sneaks them candies)
 Headmaster Igor (Strict as strict can be, teaches etiquette, religion, science, basically everything; not an unkind man 
      but few would find nice words for him)
 Darcy (attractive spanish-type originated lady, young 30's silver fox vibe (kind of like the mom in sex-education but 
      younger) runs a small local library from her guesthouse (technically a garage but no cars so you know), also takes it 
      upon herself to teach the kids in town (and sometimes adults) 
 Dussel (Chubby man who runs the vineyard, chocolate making, and olive oil making business in town, uninteresting)
+Wizard Dun (Is a yordle, can't be seen or interacted with at first, likely the players will loot their house, he will be 
+     upset by that and make a big deal about being right there, teaches about yordles and magic, sells scrolls and 
+     components.
+Butch the Butcher (Butch deals in meat, he's an ex-street rat who is just a little to good with knife, skinny with dark 
+     long hair, cold)
+Nog the Fisherman(Talks and acts just like grog, but is nog)- Is a goblin that lives and resides only in the old forest 
+     fishing the coolest deepest rivers and streams.
+Taren (Male lumberjack, doing lumberjack work to support his brand new family, super excited about his kid and tells 
+       everyone all the time)
+Tito (call him T) (Jamaican islander type farmer furthest from the rest, definitely farming or at least using lots of 
+    psychoactive type stuff, introduces the player to drug induced benefits and negatives.
