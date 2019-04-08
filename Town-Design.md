@@ -16,3 +16,4 @@ Library (Absolutely tiny, run in the garage of someones house (A historian), has
      newspapers)
 Wizards Abode (Found by passing under a tree bent over in the shape of an archway a ways into the forest, has runes carved 
      into it)
+
