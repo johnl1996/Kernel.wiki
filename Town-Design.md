@@ -1,4 +1,5 @@
 Major Locations:
+Players House (Either: Tavern Room, Purchased House, Abandoned House, Campsite in Woods, Room in Church/Castle, Room in  house of NPC, Gypsy Wagon)
 Tavern
 Apothecary (Medicines + Tutorials)
 Monastery (Healing + Prayer + Problems with other forms of medicine)
@@ -16,8 +17,16 @@ Library (Absolutely tiny, run in the garage of someones house (A historian), has
      newspapers)
 Wizards Abode (Found by passing under a tree bent over in the shape of an archway a ways into the forest, has runes carved 
      into it)
-
+Butcher (Provides Meat)
+Lumber Camp (Forest Harvesting in Progress, some dozen men with saws and axes, living in tents, etc)
+Hunting Party (Forest Harvesting in Progress, Fox Hunting Style, Kingsmen Hunting, Nobleman Hunting Party, Poachers (Money), Poachers (Poor Family), Robin Hood (And his gang of merry men), Town Hunting Party (semi-annual), etc)
+Fishing Camp (Number of fisherman 1D8, Fishing for livelyhood or personal food)
 
 Minor Locations:
 Some 40 Houses in which the 80 residents live. (Married:20 / Single:30 / Married with Children 1-7:30(10 Families Between 1- 5 Children)
-Fields: Farmland (Grows Either 
+Fields: Farmland (Grows Either Grapes/Barley/Corn/Potatoes/Tomatoes/Olives/Cotton)
+Fields(Animal): (Pigs/Cows/Ducks/Chickens/Goats/Sheep/Horses)
+Rivers: (Contain a variety of fish and such depending on what biome they are in)
+Harvested Forests (Forests in which the trees were cut down)
+Harvested Rivers (No more fish)
+Harvested Lakes (No more fish)
