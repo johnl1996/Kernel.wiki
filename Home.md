@@ -7,10 +7,6 @@ Yordle personalities are highly individualized and, much like vampires, prone to
 Medieval world on the brink of industrialization. (I.E, printing press, cast metal parts, Mechanization)
 Ever expanding city.
 
-Start the game off by doing little mini-sessions with each player to set up a childhood story arc.
-Players live together on a small  grew up in the country on a farmstead, start the game by having them do cho
-
-Player finds dragon egg? Have the dragon level up as the player does, eventually reach a point where short flights can be made on it? Small dragon so at most two people can ride it.
 How to make gathering herbs and things fun?
 Extremely detailed and very small map for unique herbs (with the excuse that everywhere else in the kingdom is being chopped down and turned into farmland to support the growing populations). 
 Maybe a protect the forest type vibe, like people want to cut it down too but you can sabotage missions and things?
