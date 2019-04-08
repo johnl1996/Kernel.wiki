@@ -17,6 +17,7 @@ Library (Absolutely tiny, run in the garage of someones house (A historian), has
      newspapers)
 Wizards Abode (Found by passing under a tree bent over in the shape of an archway a ways into the forest, has runes carved 
      into it)
+Schoolhouse- Run by the same person who runs the library, attendance is very slim (1-3 constant students sometimes more)
 Butcher (Provides Meat)
 Lumber Camp (Forest Harvesting in Progress, some dozen men with saws and axes, living in tents, etc)
 Hunting Party (Forest Harvesting in Progress, Fox Hunting Style, Kingsmen Hunting, Nobleman Hunting Party, Poachers (Money), Poachers (Poor Family), Robin Hood (And his gang of merry men), Town Hunting Party (semi-annual), etc)
