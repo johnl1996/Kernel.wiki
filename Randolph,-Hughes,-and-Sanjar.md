@@ -1,0 +1,8 @@
+The magics that surround and seemingly eb from the town of Kernel have caused a number of things to go awry, as things always do, at the worst of times. A sorcerer studying to be an artificer goes missing the same day that stone statues of cows begin to grow in number. 
+
+How all of the quests will be linked:
+
+3 Quests:
+One: Wolves capable of human intelligence have taken to stealing sheep from the town (This has led to many farmers abandoning their homes, one of which (the one furthest from the town) becomes the new home of outcast runaway ______ (forgot her name). These wolves are led by two Alphas, Flame and Bolt, who are divided as to what life should look like for the now much smarter band of wolves. Flame wishes to go on the offensive, carving out a swath of territory for the clan. Bolt on the other hand wishes only to take enough sheep to be able to rear and raise them in some further north territory away from this conflict with humanoids).
+Two: A sorcerer's child had been raising a basilisk as a pet in secret in his families barn, however due to being unable to feed it one night, it broke free of its ramshackle enclosure and is now on the loose looking for delicious chickens, and challenging all who cross it's path to staring contests (Turning them, mostly cows, to stone).
+Three: The town's sorcerer's apprentice (basilisk raiser) has been turned into a sheep by his fathers bitter rival Dreth Rotgut. Dreth having learned of the sorcerers disappearance from the town snuck into the artificer's house with the aid of his henchmen and, upon beings surprised by the son
