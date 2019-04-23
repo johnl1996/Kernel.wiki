@@ -1,5 +1,3 @@
-ILLUMINATED TRAVELBY WIL MCKINNEE(For hallucinating oneself into pic-ture books; solo adventuring typeshit). Drip a little of the yellow spittle inyour eye. Yeah, that vial... no, no,not that vial. That vial. Yeah, itshimmers.Don't worry, I've got an illuminat-ed text on hand. Your eyes won'tmake your brain bad. Just focuson the text.Sure, coughing is a part of it.More like a tic. Your lungs areprobably flooding a little. No, no,not as bad as all that. Just focus on the book.You there?Hello...?Good, you're there
-
 Winds howl outside. Thunder cracks and the lights go out. A scraping sound and a pin prick of fire flickers to life at the end of a match held between the DM's fingers. A movement later and it settles contentedly atop a candle's wick. Light spills out, illuminating the room around you. You count to ten. Damn, still no power. The wind continues to howl.
 Seconds pass and the storm quiets for a tick. BANG BANG BANG. Great booming knocks echo in the room around you. You look up, the door, no, wait. Not the door to the hall, the sound's coming from your bedroom. Louder than the storm outside. Another round of knocks and the frame gives. BOOM, the door falls with a crack. Through a pile of smoke and soot and ash a figure emerges. Tall, broad shoulders, a shaggy mess of long black hair that stops midway down the creatures back. His, for you can tell from the beard that it's a he, his clothes are old and tweed with patches covering more space than the orignal clothe. In his hand is a leather case.
 "Hullo" he says. His eyes scan the room. "Seems I'm just in time" Lightning cracks outside.
@@ -17,6 +15,21 @@ This last vial was different. The liquid in it just sat there, a dull ugly yello
 "Think you've got the stones to take on a hun'ed foot serpent, with teeth big as swords and twice as sharp?"
 "Nah, that kid had spunk" Another pause his eyes blink, "shame about the parents" 
 "Nah, enough of that talk, you've got the choice, but this here's a story what needs a group like you, if you think you can handle it". At this he produces a book from that old leather bag. The cover is beaten metal, bronze most likely, showing the scene of some great mountain overlooking a little town below. It's bound with leather hinges that look worn and ratty. He opens the spine, delicately, you notice. He holds the volume almost like you'd hold a baby bird, some fragile little thing that had fallen out of it's nest high up in the trees. 
-"The Beast" he says. His eyes gleam. "Now this, this is a good one"
-"What do you say?"
-A book titled "The Beast"
+"The Beast" he says. His eyes gleam. "Now this, this is a good one."
+"So" he looks up from admiring the book, "What do you say?"
+
+[WAIT FOR GROUP FEEDBACK]
+
+"Alright, good" "Your first then" [Pick a player at random (maybe the one who spoke first)]
+"Drip a little of the yellow spittle in your eye."
+"Yeah, that vial... no, no,not that vial. That vial. Yeah, ugly t'aint it."
+"Don't worry, I've got the text on hand right ere."
+"Your eyes won't make your brain bad. Just focus on the text." 
+"Sure, coughing is a part of it. More like a tic. Your lungs are probably flooding a little. No, no,not as bad as all that. Just focus on the book.You there?" 
+"Hello...?"
+"Good, you're there."
+"Now the rest of 'ya"
+
+One by one the bottle passes around the table, and all the stars twinkle out...
+
+Wait, stars? Wasn't it storming just a second ago?
