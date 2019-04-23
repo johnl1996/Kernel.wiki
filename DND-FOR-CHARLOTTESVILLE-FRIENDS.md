@@ -33,7 +33,7 @@ At this he produces a book from that old leather bag. The cover is beaten metal,
 "Good, you're there."
 "Now the rest of 'ya"
 
-One by one the bottle passes around the table, and all the stars twinkle out...
+One by one the bottle passes around the table, and all the stars twinkle...
 
 Stars? 
 Millions of them gleam over head, in constellations you've never seen, in colors, you've barely imagined. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes weaving and intertwining, stretching in all directions far over the horizon. 
