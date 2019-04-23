@@ -11,12 +11,15 @@ This last vial was different. The liquid in it just sat there, a dull ugly yello
 "I'm a dealer" A pause, "I sell stories, love and adventure, heroes and villains, that type 'O stuff". "There's always stories, and they always need heroes". "Who was it, you think, that put 'ol Herc up against that lion", "or set up Odysseus on that proud ship 'O his", "You think Little Robby could have got into that mean old kings castle on his own, do yah?" "Uh, uh"  He lowers his head and puts his hands on the table leaning over so far that you can feel his breath against your skin. "It was me". "I said I was dealer, yeah no, that's not quite right", "I'm more of a broker, see, I've got stories, Loads, and people sitting in cubicles, lusting after adventure, more o' 'em than drops in the ocean" "I bring the two together, and see what happens". "Then maybe I sell the whole thing to some bookish type, likes to write things down" "A couple clicks o' the keys and boom. New bestseller" 
 "And I got somethin' extra special in mind for you lot, if ya fancies yourselves brave types" 
 "Course I always give the choice, Loads of critics these days, pickin up books thinking they can do better than the heroes I put in 'em" 
-"You all gone be like that huh?, maybe you're fancy'n yourselves going through magic school like little harry?
+"You all gone be like that huh?, maybe you're fancy'n yourselves going through magic school like little harry?"
 "Think you've got the stones to take on a hun'ed foot serpent, with teeth big as swords and twice as sharp?"
 "Nah, that kid had spunk" Another pause his eyes blink, "shame about the parents" 
-"Nah, enough of that talk, you've got the choice, but this here's a story what needs a group like you, if you think you can handle it". At this he produces a book from that old leather bag. The cover is beaten metal, bronze most likely, showing the scene of some great mountain overlooking a little town below. It's bound with leather hinges that look worn and ratty. He opens the spine, delicately, you notice. He holds the volume almost like you'd hold a baby bird, some fragile little thing that had fallen out of it's nest high up in the trees. 
+"Nah, enough of that talk, you've got the choice, but this here's a story what needs a group like you, if you think you can handle it". 
+
+At this he produces a book from that old leather bag. The cover is beaten metal, bronze most likely, showing the scene of some great mountain overlooking a little town below. It's bound with leather hinges that look worn and ratty. He opens the spine, delicately, you notice. He holds the volume almost like you'd hold a baby bird, some fragile little thing that had fallen out of it's nest high up in the trees. 
+
 "The Beast" he says. His eyes gleam. "Now this, this is a good one."
-"So" he looks up from admiring the book, "What do you say?"
+"So" he looks up from admiring the book, "What do you say?, Want ta go on an adventure?"
 
 [WAIT FOR GROUP FEEDBACK]
 
@@ -32,4 +35,8 @@ This last vial was different. The liquid in it just sat there, a dull ugly yello
 
 One by one the bottle passes around the table, and all the stars twinkle out...
 
-Wait, stars? Wasn't it storming just a second ago?
+Stars? 
+Millions of them gleam over head, in constellations you've never seen, in colors, you've barely imagined. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes weaving and intertwining, stretching in all directions far over the horizon. 
+The air is cold, so cold it burns your lungs and numbs your face. 
+Snow covers the ground, inches thick it comes up to the bottoms of your calves numbing them as well and turning the skin a bright pink color. Only a hundred yards away, a great lake sits, reflecting all of this. Beyond the lake two great stand vigil over the frozen earth, from between them you can see a thin trail of wispy smoke rise up.
+
