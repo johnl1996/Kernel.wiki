@@ -38,5 +38,7 @@ One by one the bottle passes around the table, and all the stars twinkle...
 Stars? 
 Millions of them gleam over head, in constellations you've never seen, in colors, you've barely imagined. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes weaving and intertwining, stretching in all directions far over the horizon. 
 The air is cold, so cold it burns your lungs and numbs your face. 
-Snow covers the ground, inches thick it comes up to the bottoms of your calves numbing them as well and turning the skin a bright pink color. Only a hundred yards away, a great lake sits, reflecting all of this. Beyond the lake two great stand vigil over the frozen earth, from between them you can see a thin trail of wispy smoke rise up.
+Snow covers the ground, inches thick it comes up to the bottoms of your calves numbing them as well and turning the skin a bright pink color. Only a hundred yards away, a great lake sits, reflecting all of this. Beyond the lake two mountains stand vigil over the frozen earth, from between them you can see a wispy trail of smoke rise into the sky.
 
+1. Players arrive in a big town, or a small city  
+4. At some point in a dark room or alley or such the players will encounter a creepy youngish kid hiding in the vents or walls or such who tells them they're not strong enough to defeat the beast at the moment. They need to get certain ingredients together to brew a potion that boosts their strength to unimaginable levels (lets them cast 1,6th level spell 2, 5th, etc. depending on potency , give them materials to get 3 6ths levels 4 5ths  6 4ths 3 3rds.01452  
