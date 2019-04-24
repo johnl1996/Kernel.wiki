@@ -38,4 +38,15 @@ One by one the bottle passes around the table, and all the stars twinkle...
 Stars? 
 Millions of them gleam over head, constellations you've never seen. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes above your head before disapearing off into the distance. 
 The air is cold, so cold it burns your lungs and numbs your face. 
-A dusting of snow covers the ground where you stand about half-way up the side of a yawning mountain, below you a great lake sits, a cosmic mirror reflecting the heavens above. A large bustling town lies lakeside not yet feeling the sting of winter, green grass still grows, and the trees in the forest next to it appear to be stubbornly holding on to their leaves. As you stare, a light appears over the horizon, it must be sunrise. 
+A dusting of snow covers the ground where you stand about half-way up the side of a yawning mountain, below you a great lake sits, a cosmic mirror reflecting the heavens above. A large bustling town lies lakeside not yet feeling the sting of winter, green grass still grows, and the trees in the forest next to it appear to be stubbornly holding on to their leaves. As you stare, a light appears over the horizon, it's sunrise. 
+
+1. A hare bursts through the snow attempting to engage players, around its neck is a tiny little wooden sign hung by a length of rope, it says follow me to glory!
+2. Have the hare lead players down the mountain towards a tiny little shop set up next to a cave. 
+3. Have the owner greet the players enthusiastically and marveling at their various attributes. 
+4. Have the owner produce the wands for players to test, says they're free to keep any wands they want he's just interested in learning the various spell effects with the custom machine of his making. 
+5. Use the net libram of 10,000 magical effects to determine what happens 
+6. Have the players keep going until they run out of stamina or are to wary of the effects to continue. 
+7. Surely by that point some oh so horrible awful things would happen and it is then that the shop keep innocently lets the player know that he actually has a wand of [counter wand] that will reverse any terrible spells or effects the players are now living with. 
+8. Have the shopkeep inform them that his corporeal form is far away and safe and that he has so many wands he doesnt even care what happens to this shop and that a 'healing' is very expensive, they can make the gold in that little town down the mountain surely. Smart adventures like them of course. 
+9. They get into town and theres plenty of opportunities for money making but none of them are very great ways to make 2,400gold (800 gold per player that needs a reversal). They do a bunch of little things around the town to make something like a 100 gold and then somebody approaches them from an alleyway saying he's got a way for the group to make quite a pretty penny. There a thing that needs stealing from a guy thats got to heavy of pockets and theyre doing them a favor. 
+10. Begin [A little bit of thieving] adventure with extra effects that some players are probably pretty gruesome looking and or sneeze and cause fires, etc. 
