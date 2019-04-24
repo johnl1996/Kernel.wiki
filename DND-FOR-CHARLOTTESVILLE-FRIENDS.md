@@ -36,9 +36,6 @@ At this he produces a book from that old leather bag. The cover is beaten metal,
 One by one the bottle passes around the table, and all the stars twinkle...
 
 Stars? 
-Millions of them gleam over head, in constellations you've never seen, in colors, you've barely imagined. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes above your head. They stretch off into the distance. 
+Millions of them gleam over head, constellations you've never seen. Great swaths of sky look to be painted with hues of smoky purples, blues, and reds. Bright green and pink lights dance like cosmic snakes above your head before disapearing off into the distance. 
 The air is cold, so cold it burns your lungs and numbs your face. 
-Snow covers the ground, inches thick it comes up to the bottoms of your calves numbing them as well and turning the skin a bright pink color. Only a hundred yards away, a great lake sits, a cosmic mirror reflecting the heavens above. On it's edge a massive castle stands, framed by two towering mountains. Smoke rises from a hidden chimney. The castle's gate stands open 
-
-1. Players arrive in a big town, or a small city  
-4. At some point in a dark room or alley or such the players will encounter a creepy youngish kid hiding in the vents or walls or such who tells them they're not strong enough to defeat the beast at the moment. They need to get certain ingredients together to brew a potion that boosts their strength to unimaginable levels (lets them cast 1,6th level spell 2, 5th, etc. depending on potency , give them materials to get 3 6ths levels 4 5ths  6 4ths 3 3rds.01452  
+A dusting of snow covers the ground where you stand about half-way up the side of a yawning mountain, below you a great lake sits, a cosmic mirror reflecting the heavens above. A large bustling town lies lakeside not yet feeling the sting of winter, green grass still grows, and the trees in the forest next to it appear to be stubbornly holding on to their leaves. As you stare, a light appears over the horizon, it must be sunrise. 
